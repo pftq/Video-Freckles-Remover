@@ -1,7 +1,18 @@
 # Video-Freckles-Remover
 Removes freckles from the skin in a video for basic airbrushing.
 
-Download here: https://github.com/pftq/Video-Freckles-Remover/releases/tag/20261203
+Download here: https://github.com/pftq/Video-Freckles-Remover/releases/tag/20261203<br>
+You may also find these useful (one-click to download all [here](https://drive.google.com/drive/folders/1nvQFC5uwsZlf-82LuskCP-qut9xHw-lt?usp=sharing)):\
+• [Video Debanding](https://github.com/pftq/Video-Debanding) (fixes quality issues with repeat re-processing/compression)\
+• [Video Compare](https://github.com/pftq/Video-Compare) (to check export errors, differences, etc)\
+• [MP4 Audio Delay Fix](https://github.com/pftq/MP4-Audio-Delay-Fix) (20ms delay at start of file)\
+• [Video Frame Sync](https://github.com/pftq/Video-Frame-Sync) (syncing 2 files that drift out of sync)\
+• [Video Color Match](https://github.com/pftq/VideoColorMatch) (correcting color grading drift)\
+• [Video Mask](https://github.com/pftq/Video-Mask) (mask, sync, color-correct, and merge changes in one tool)\
+• [Video Splicer](https://github.com/pftq/Video-Splicer) (trim or join MP4s without re-encoding)\
+• [Screencaps Generator](https://github.com/pftq/Screencaps-Generator) (smart screencaps selection + gallery grid sheet)\
+• [Video To Selective Color](https://github.com/pftq/Video-To-Selective-Color) (selectively leave things in color on black-and-white video)\
+• [Video Player](https://github.com/pftq/Video-Player) (extremely fast, no bloat, stripped-down from other tools)
 
 This is a short script I used to airbrush the skin a bit in the "Game Hound" music video with Hannah Fierman.  I went ahead and packaged it a bit so it's more reusable across projects.
 
