@@ -11,10 +11,17 @@ This is a short script I used to airbrush the skin a bit in the "Game Hound" mus
 Credits
 
 OpenCV, freckle detection, motion tracking, and skin repair
+
 NumPy, pixel calculations and blending
+
 FFmpeg, video decoding, encoding, and audio passthrough
+
 PyAV, Python interface to FFmpeg
+
 Pillow, video preview display
+
 Python, application runtime
+
 Tcl/Tk, desktop interface
+
 PyInstaller, portable Windows packaging
