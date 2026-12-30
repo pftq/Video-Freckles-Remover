@@ -13,8 +13,7 @@ You may also find these useful (one-click to download all [here](https://drive.g
 • [Video To Selective Color](https://github.com/pftq/Video-To-Selective-Color) (selectively leave things in color on black-and-white video)\
 • [Video Restore](https://github.com/pftq/Video-Restore) (fixes deterioration from AI edit tools)\
 • [Video Debanding](https://github.com/pftq/Video-Debanding) (fixes jagged banding from overprocessing/compression)\
-• [Adobe CS5 MP4 Fix for Color Tint](https://github.com/pftq/Adobe-CS5-MP4-Fix-for-Color-Tint) (fixes the pink tint old Premiere adds to MP4s)\
-• [Screencaps Generator](https://github.com/pftq/Screencaps-Generator) (smart screencaps selection + gallery grid sheet)
+• [Adobe CS5 MP4 Fix for Color Tint](https://github.com/pftq/Adobe-CS5-MP4-Fix-for-Color-Tint) (fixes the pink tint old Premiere adds to MP4s)
 
 This is a short script I used to airbrush the skin a bit in the "Game Hound" music video with Hannah Fierman.  I went ahead and packaged it a bit so it's more reusable across projects.
 
